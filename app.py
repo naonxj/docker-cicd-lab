@@ -69,7 +69,7 @@ def add(a, b):
     return jsonify({
         "a": a,
         "b": b,
-        "result": a - b
+        "result": a + b
     })
 
 
